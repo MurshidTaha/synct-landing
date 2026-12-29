@@ -889,7 +889,7 @@
     <li><a href="#features">Features</a></li>
     <li><a href="#security">Security</a></li>
     <li><a href="#how">How it works</a></li>
-    <li><a href="#download" class="nav-cta">Get the app</a></li>
+    <li><a href="#download" class="nav-cta">Project status</a></li>
   </ul>
 </nav>
 
@@ -902,21 +902,21 @@
 
   <div class="hero-badge">
     <span class="badge-dot"></span>
-    Signal Protocol Encrypted · End-to-End
+    Development preview · Tested messaging relay
   </div>
 
   <h1 class="hero-title">
-    <span class="line-1">Messaging that's</span>
-    <span class="line-2"><span class="accent-word">actually</span> private.</span>
+    <span class="line-1">Messaging built for</span>
+    <span class="line-2"><span class="accent-word">real</span> conversations.</span>
   </h1>
 
   <p class="hero-sub">
-    SyncT is a privacy-first messenger built on the Signal Protocol. Fast, secure, and beautifully simple — the way communication should be.
+    SyncT is a messaging application in development by Muhammad Taha, with a tested real-time backend and Flutter client.
   </p>
 
   <div class="hero-actions">
     <a href="#download" class="btn-primary">
-      Download SyncT
+      Explore the project
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
     <a href="#how" class="btn-secondary">
@@ -932,22 +932,9 @@
 
 <!-- ── STATS ── -->
 <div class="stats-strip">
-  <div class="stat-item reveal">
-    <div class="stat-num">256<span>-bit</span></div>
-    <div class="stat-label">AES Encryption</div>
-  </div>
-  <div class="stat-item reveal">
-    <div class="stat-num">0<span>ms</span></div>
-    <div class="stat-label">Metadata stored</div>
-  </div>
-  <div class="stat-item reveal">
-    <div class="stat-num">E2E</div>
-    <div class="stat-label">All messages</div>
-  </div>
-  <div class="stat-item reveal">
-    <div class="stat-num">100<span>%</span></div>
-    <div class="stat-label">Open protocol</div>
-  </div>
+  <div class="stat-item reveal"><div class="stat-num">7</div><div class="stat-label">Backend integration tests passed</div></div>
+  <div class="stat-item reveal"><div class="stat-num">2</div><div class="stat-label">Flutter tests passed</div></div>
+  <div class="stat-item reveal"><div class="stat-num">Web</div><div class="stat-label">Client build verified</div></div>
 </div>
 
 <!-- ── FEATURES ── -->
@@ -957,45 +944,45 @@
       <div class="section-tag">What you get</div>
       <h2 class="section-title">Built different<br/>from the ground up.</h2>
     </div>
-    <p class="section-desc">Every feature in SyncT is designed with one goal: give you total control over your conversations.</p>
+    <p class="section-desc">Explore the implemented messaging relay and the planned client features.</p>
   </div>
 
   <div class="features-grid reveal">
     <div class="feature-card">
       <div class="feature-icon">🔐</div>
-      <div class="feature-name">End-to-End Encryption</div>
-      <div class="feature-desc">Every message encrypted on your device before it leaves. Only you and your recipient can read it — nobody else, ever.</div>
-      <span class="feature-tag">Signal Protocol</span>
+      <div class="feature-name">Device authentication</div>
+      <div class="feature-desc">Device-bound authentication and one-time codes have passed backend integration tests.</div>
+      <span class="feature-tag">Authentication</span>
     </div>
     <div class="feature-card">
       <div class="feature-icon">⚡</div>
       <div class="feature-name">Real-time Messaging</div>
-      <div class="feature-desc">Instant delivery powered by Socket.io. Messages arrive in milliseconds, with delivery and read receipts.</div>
+      <div class="feature-desc">Socket.IO relay checks conversation membership, queues offline messages and processes recipient acknowledgments.</div>
       <span class="feature-tag">WebSocket</span>
     </div>
     <div class="feature-card">
       <div class="feature-icon">👥</div>
       <div class="feature-name">Group Chats</div>
-      <div class="feature-desc">Create encrypted group conversations with invite links. Full admin controls — add, remove, and manage members.</div>
+      <div class="feature-desc">Group membership metadata and access checks are tested. Full group messaging remains in development.</div>
       <span class="feature-tag">Multi-device</span>
     </div>
     <div class="feature-card">
       <div class="feature-icon">📁</div>
       <div class="feature-name">Media Sharing</div>
-      <div class="feature-desc">Share photos, videos, and files — all encrypted in transit and at rest. Stored securely on Backblaze B2.</div>
-      <span class="feature-tag">Encrypted storage</span>
+      <div class="feature-desc">Media sharing is a planned feature requiring storage integration verification.</div>
+      <span class="feature-tag">Planned</span>
     </div>
     <div class="feature-card">
       <div class="feature-icon">🌐</div>
       <div class="feature-name">Multi-device support</div>
-      <div class="feature-desc">Link your tablet or second phone with a QR code. Your conversations sync seamlessly across all your devices.</div>
-      <span class="feature-tag">QR Link token</span>
+      <div class="feature-desc">Device authentication is implemented. Cross-device synchronization requires further testing.</div>
+      <span class="feature-tag">Development</span>
     </div>
     <div class="feature-card">
       <div class="feature-icon">📵</div>
-      <div class="feature-name">Zero metadata</div>
-      <div class="feature-desc">We don't log who you talk to, when, or how often. Your social graph is yours — we have no interest in it.</div>
-      <span class="feature-tag">Privacy-first</span>
+      <div class="feature-name">Access controls</div>
+      <div class="feature-desc">Conversation membership and private group metadata access are covered by backend tests.</div>
+      <span class="feature-tag">Verified backend</span>
     </div>
   </div>
 </section>
@@ -1020,7 +1007,7 @@
             <div class="msg-time">12:21 PM</div>
           </div>
           <div>
-            <div class="msg me">yes got it, all encrypted 🔐</div>
+            <div class="msg me">yes got it, thanks</div>
             <div class="msg-time right">12:22 PM</div>
           </div>
           <div>
@@ -1034,8 +1021,8 @@
       <div class="signal-badge">
         <div class="signal-badge-icon">🛡️</div>
         <div>
-          <div class="signal-badge-text">Signal Protocol</div>
-          <div class="signal-badge-sub">X3DH + Double Ratchet</div>
+          <div class="signal-badge-text">Message relay</div>
+          <div class="signal-badge-sub">Socket.IO · Offline queue</div>
         </div>
       </div>
 
@@ -1057,27 +1044,27 @@
 
     <div class="reveal">
       <div class="section-tag">How it works</div>
-      <h2 class="section-title">Privacy in<br/>three steps.</h2>
+      <h2 class="section-title">Messaging in<br/>three steps.</h2>
       <div class="how-steps">
         <div class="how-step">
           <div class="step-num">01</div>
           <div class="step-body">
-            <div class="step-title">Verify with WhatsApp OTP</div>
-            <div class="step-desc">Sign up with your phone number. We send a one-time code via WhatsApp — no email, no password, no data to leak.</div>
+            <div class="step-title">Verify your account</div>
+            <div class="step-desc">The backend validates one-time codes and limits repeated attempts.</div>
           </div>
         </div>
         <div class="how-step">
           <div class="step-num">02</div>
           <div class="step-body">
-            <div class="step-title">Keys generated on your device</div>
-            <div class="step-desc">Your encryption keys are created locally and never leave your phone. We hold public keys only — useless without your private key.</div>
+            <div class="step-title">Authenticate your device</div>
+            <div class="step-desc">Device-bound access tokens identify authorized sessions.</div>
           </div>
         </div>
         <div class="how-step">
           <div class="step-num">03</div>
           <div class="step-body">
-            <div class="step-title">Messages encrypted before sending</div>
-            <div class="step-desc">Every message is encrypted on your device using the Signal Protocol. Our servers see only ciphertext — unreadable blobs.</div>
+            <div class="step-title">Send a message</div>
+            <div class="step-desc">The relay checks membership and queues messages until the recipient acknowledges them.</div>
           </div>
         </div>
       </div>
@@ -1089,70 +1076,23 @@
 <div class="security-section" id="security">
   <div class="security-inner">
     <div class="reveal">
-      <div class="section-tag">Under the hood</div>
-      <h2 class="section-title">Cryptography<br/>you can trust.</h2>
-      <p class="section-desc">SyncT is built on the same cryptographic foundations as Signal and WhatsApp — open, auditable, and battle-tested.</p>
-      <div class="security-pills">
-        <div class="pill"><div class="pill-dot"></div>Signal Protocol (X3DH)</div>
-        <div class="pill"><div class="pill-dot"></div>Double Ratchet Algorithm</div>
-        <div class="pill"><div class="pill-dot"></div>Curve25519 key exchange</div>
-        <div class="pill"><div class="pill-dot"></div>AES-256-GCM</div>
-        <div class="pill"><div class="pill-dot"></div>HMAC-SHA256</div>
-        <div class="pill"><div class="pill-dot"></div>Forward secrecy</div>
-        <div class="pill"><div class="pill-dot"></div>Break-in recovery</div>
-      </div>
-    </div>
-
-    <div class="terminal reveal">
-      <div class="terminal-bar">
-        <div class="dot red"></div>
-        <div class="dot yellow"></div>
-        <div class="dot green"></div>
-        <div class="terminal-title">synct — encryption.ts</div>
-      </div>
-      <div class="terminal-body">
-        <div><span class="t-dim">// Signal Protocol key exchange</span></div>
-        <div><span class="t-blue">const</span> <span class="t-white">session</span> = <span class="t-blue">await</span> <span class="t-accent">buildSession</span>({</div>
-        <div>&nbsp;&nbsp;<span class="t-text">identityKey</span>: user.<span class="t-accent">publicKey</span>,</div>
-        <div>&nbsp;&nbsp;<span class="t-text">signedPreKey</span>: bundle.<span class="t-accent">signedPreKey</span>,</div>
-        <div>&nbsp;&nbsp;<span class="t-text">oneTimePreKey</span>: bundle.<span class="t-accent">preKey</span>,</div>
-        <div>});</div>
-        <div>&nbsp;</div>
-        <div><span class="t-dim">// Encrypt message — never leaves device as plaintext</span></div>
-        <div><span class="t-blue">const</span> <span class="t-white">ciphertext</span> = <span class="t-blue">await</span> session</div>
-        <div>&nbsp;&nbsp;.<span class="t-accent">encrypt</span>(message.<span class="t-text">content</span>);</div>
-        <div>&nbsp;</div>
-        <div><span class="t-dim">// Server stores only ↓ (unreadable)</span></div>
-        <div><span class="t-white">encrypted_blob</span>: <span class="t-accent">"a3f9c2b8e1..."</span> <span class="t-cursor"></span></div>
-      </div>
+      <div class="section-tag">Engineering status</div>
+      <h2 class="section-title">Verified backend<br/>workflows.</h2>
+      <p class="section-desc">Device authentication, conversation membership, private group metadata and offline relay delivery have passed integration tests. End-to-end encryption, media storage, group calls and native mobile builds require further verification.</p>
     </div>
   </div>
 </div>
-
 <!-- ── CTA / DOWNLOAD ── -->
 <div class="cta-section" id="download">
   <div class="reveal">
     <h2 class="cta-title">Take back your<br/><em style="font-family: var(--font-serif); color: var(--accent);">conversations.</em></h2>
-    <p class="cta-sub">Free. No ads. No data mining. Just messaging — the way it should have always been.</p>
+    <p class="cta-sub">Explore the development preview and project status. Public app-store downloads are not available yet.</p>
 
     <div class="cta-actions">
-      <a href="#" class="store-btn">
-        <div class="store-icon">🍎</div>
-        <div>
-          <div class="store-sub">Download on the</div>
-          <div class="store-name">App Store</div>
-        </div>
-      </a>
-      <a href="#" class="store-btn">
-        <div class="store-icon">▶</div>
-        <div>
-          <div class="store-sub">Get it on</div>
-          <div class="store-name">Google Play</div>
-        </div>
-      </a>
-    </div>
-
-    <div class="cta-note">
+  <a href="https://tahagillani.me/" class="store-btn">Developer portfolio</a>
+  <a href="https://github.com/MurshidTaha" class="store-btn">GitHub profile</a>
+</div>
+<div class="cta-note">
       By Muhammad Taha Shah Gillani &nbsp;·&nbsp; Simple yet Networking Compatible
     </div>
   </div>
@@ -1161,13 +1101,13 @@
 <!-- ── FOOTER ── -->
 <footer>
   <div class="footer-copy">
-    © 2026 SyncT. Built with care by <a href="#">Muhammad Taha Shah Gillani</a>.
+    © 2026 SyncT. Built with care by <a href="https://tahagillani.me/">Muhammad Taha Shah Gillani</a>.
   </div>
   <ul class="footer-links">
-    <li><a href="#">Privacy Policy</a></li>
-    <li><a href="#">Terms</a></li>
-    <li><a href="#">GitHub</a></li>
-    <li><a href="#">Contact</a></li>
+    
+    
+    <li><a href="https://github.com/MurshidTaha">GitHub</a></li>
+    <li><a href="https://tahagillani.me/#contact">Contact</a></li>
   </ul>
 </footer>
 
